@@ -19,7 +19,7 @@ def get_response(message: str) -> str:
     shrgsis = {'шргсис', 'шргсиса'}
     vrgsis = {'вргсис', 'вргсиса'}
     jobs = {'работа', 'вакансии', 'работу'}
-    chief = {'руководитель', 'Директор', 'начальник'}
+    chief = {'руководитель', 'директор', 'начальник'}
 
     if greetings & set(words):
         return 'Привет! чем могу помочь?'
@@ -45,7 +45,6 @@ if __name__ == "__main__":
     while True:
         user_input = input("Гость задавай вопрос: ")
         if user_input.lower() in ['выход', 'quit', 'exit']:
-            print("До свидания Гость, если еще нужна помощь, ты спроси меня!")
+            print("До свидания Гость, если еще нужна помощь, Вы спрашивайте!")
             break
         print("Гость： ", get_response(user_input))
-
